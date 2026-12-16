@@ -1,6 +1,6 @@
 # Akashvani (All India Radio) Live Stations
 
-Automated daily mirror of All India Radio live stream URLs from `akashvani.gov.in` for WebRadio OS.
+Automated daily mirror of All India Radio live stream URLs from `Akashvani` for WebRadio OS.
 
 <!-- BEGIN: station list -->
 *Last updated: 2026-12-16 16:42:34
