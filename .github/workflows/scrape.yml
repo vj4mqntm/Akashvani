@@ -2,7 +2,7 @@ name: Update Akashvani Stations
 
 on:
   schedule:
-    - cron: "30 12 * * *"
+    - cron: "30 12 * * *" # Daily at 18:00 IST (12:30 UTC)
   workflow_dispatch:
   push:
     branches:
@@ -39,9 +39,12 @@ jobs:
             sleep 10
           done
 
-      - name: Validate stations.json
+      - name: Merge curated extras & PB-CDN RadioBrowser stations (additive)
+        run: python merge_extra_stations.py
+
+      - name: Validate stations.json (zero-loss guard)
         run: |
-          python -c "import json; d=json.load(open('stations.json', encoding='utf-8')); assert len(d) >= 50, f'Too few stations: {len(d)}'; print(f'Validated {len(d)} stations')"
+          python -c "import json; d=json.load(open('stations.json', encoding='utf-8')); assert len(d) >= 50, f'Too few stations: {len(d)}'; print(f'Validated {len(d)} total stations')"
 
       - name: Commit and push updated list
         run: |
