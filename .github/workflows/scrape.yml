@@ -1,0 +1,50 @@
+name: Update Akashvani Stations
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stations:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Scrape Akashvani live streams (with retry)
+        run: |
+          for i in 1 2 3; do
+            python scrape_radio.py && break
+            echo "Attempt $i failed, retrying in 10s..."
+            sleep 10
+          done
+
+      - name: Validate stations.json
+        run: |
+          python -c "import json; d=json.load(open('stations.json', encoding='utf-8')); assert len(d) >= 50, f'Too few stations: {len(d)}'; print(f'Validated {len(d)} stations')"
+
+      - name: Commit and push updated list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add stations.json README.md
+          if git diff --cached --quiet; then
+            echo "No stream URL changes detected today."
+          else
+            git commit -m "Update Akashvani stations ($(date -u +%Y-%m-%d))"
+            git push
+          fi
