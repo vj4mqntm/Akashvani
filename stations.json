@@ -2214,5 +2214,125 @@
     "language": "Bengali",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/482",
     "epg_id": "293"
+  },
+  {
+    "name": "AIR Alwar",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio153/playlist.m3u8",
+    "state": "RĀJASTHĀN",
+    "language": "English,Hindi",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "Air FM Rainbow Bangalore",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/playlist.m3u8",
+    "state": "NATIONAL",
+    "language": "Kannada",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "AIR Jeypore",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio112/playlist.m3u8",
+    "state": "NATIONAL",
+    "language": "Hindi",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "Air Karaikal",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio050/playlist.m3u8",
+    "state": "TAMIL NĀDU",
+    "language": "Tamil",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "AIR KODAI FM",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8",
+    "state": "TAMIL NĀDU",
+    "language": "Tamil",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "AIR Madurai AM1269",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio127/chunklist.m3u8",
+    "state": "TAMIL NĀDU",
+    "language": "Hindi",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "AIR Madurai FM",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/chunklist.m3u8",
+    "state": "TAMIL NĀDU",
+    "language": "Tamil",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "AIR Malayalam",
+    "stream_url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8",
+    "state": "KERALA",
+    "language": "Malayalam",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "AIR Nagercoil",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8",
+    "state": "TAMIL NĀDU",
+    "language": "Tamil",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "AIR Puducherry 1215",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio097/chunklist.m3u8",
+    "state": "TAMIL NĀDU",
+    "language": "Hindi",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "AIR Tuticorin",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8",
+    "state": "NATIONAL",
+    "language": "Tamil",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "AIR Ujjain",
+    "stream_url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8",
+    "state": "MADHYA PRADESH",
+    "language": "Hindi",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "Air Vividh Bharti",
+    "stream_url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
+    "state": "NATIONAL",
+    "language": "Hindi",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "Vividh Bharati 102.8 FM in Hyderabad",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio034/playlist.m3u8",
+    "state": "NATIONAL",
+    "language": "Hindi",
+    "epg_url": "",
+    "epg_id": ""
+  },
+  {
+    "name": "Vividh Bharati Cuttack (VBS)",
+    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
+    "state": "NATIONAL",
+    "language": "Hindi",
+    "epg_url": "",
+    "epg_id": ""
   }
 ]
