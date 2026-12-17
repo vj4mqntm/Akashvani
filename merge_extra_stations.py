@@ -35,8 +35,16 @@ def is_modern_pb_cdn(url: str) -> bool:
         return False
 
 
+def is_legacy_bitgravity(url: str) -> bool:
+    try:
+        host = (urlparse(url).hostname or "").lower()
+        return host == "bitgravity.com" or host.endswith(".bitgravity.com")
+    except Exception:
+        return "bitgravity.com" in (url or "").lower()
+
+
 def fetch_radiobrowser_air() -> list:
-    headers = {"User-Agent": "WebRadioOS-AkashvaniMerger/2.0"}
+    headers = {"User-Agent": "WebRadioOS-AkashvaniMerger/2.1"}
     queries = [
         "/json/stations/search?countrycode=IN&name=akashvani&hidebroken=true&limit=500",
         "/json/stations/search?countrycode=IN&name=all%20india%20radio&hidebroken=true&limit=500",
@@ -97,7 +105,7 @@ def main() -> None:
     }
     stations = [
         s for s in raw_stations
-        if not ("bitgravity.com" in (s.get("stream_url") or "").lower() and norm_name(s.get("name", "")) in modern_names)
+        if not (is_legacy_bitgravity(s.get("stream_url", "")) and norm_name(s.get("name", "")) in modern_names)
     ]
 
     base_count = len(stations)
@@ -106,6 +114,7 @@ def main() -> None:
 
     extra_added = 0
     extra_upgraded = 0
+    extra_yielded = 0
     if os.path.exists(EXTRA_FILE):
         with open(EXTRA_FILE, "r", encoding="utf-8") as f:
             extras = json.load(f)
@@ -118,12 +127,16 @@ def main() -> None:
                 nn = norm_name(nm)
                 if item.get("override") and nn in idx_by_name:
                     old_u = norm_url(stations[idx_by_name[nn]].get("stream_url", ""))
-                    if old_u != u:
-                        stations[idx_by_name[nn]]["stream_url"] = u
-                        seen_urls.add(u)
-                        extra_upgraded += 1
+                    if is_legacy_bitgravity(old_u):
+                        if old_u != u:
+                            stations[idx_by_name[nn]]["stream_url"] = u
+                            seen_urls.add(u)
+                            extra_upgraded += 1
+                    else:
+                        extra_yielded += 1
+                        print(f"[YIELD] {nm}: live.php already upgraded to {old_u}")
                     continue
-                if u in seen_urls:
+                if u in seen_urls or nn in idx_by_name:
                     continue
                 stations.append({
                     "name": nm,
@@ -158,7 +171,8 @@ def main() -> None:
 
     print(
         f"[OK] Merged stations.json: base={base_count}, extra_added={extra_added}, "
-        f"extra_upgraded={extra_upgraded}, rb_cdn_added={rb_added}, total={len(stations)}"
+        f"extra_upgraded={extra_upgraded}, extra_yielded={extra_yielded}, "
+        f"rb_cdn_added={rb_added}, total={len(stations)}"
     )
 
 

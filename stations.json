@@ -76,7 +76,7 @@
     "stream_url": "https://radio.wavespb.com/live/fbc6b60c0bdf0293/fbc6b60c0bdf0293.m3u8",
     "state": "ANDAMAN NICOBAR",
     "language": "Hindi, English, Nicobarese",
-    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/#",
+    "epg_url": "",
     "epg_id": "304"
   },
   {
@@ -171,7 +171,7 @@
     "name": "Akashvani Itanagar",
     "stream_url": "https://radio.wavespb.com/live/098c57a7f382c0d4/098c57a7f382c0d4.m3u8",
     "state": "ARUNACHAL PRADESH",
-    "language": "Hindi, English​",
+    "language": "Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/335",
     "epg_id": "54"
   },
@@ -433,10 +433,18 @@
   },
   {
     "name": "VBS Panaji",
+    "stream_url": "https://radio.wavespb.com/live/b81bbbde96b8e2b9/b81bbbde96b8e2b9.m3u8",
+    "state": "GOA",
+    "language": "Konkani, Marathi, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/334",
+    "epg_id": "85"
+  },
+  {
+    "name": "FM Rainbow Goa",
     "stream_url": "https://radio.wavespb.com/live/39dd51a3e97b19b1/39dd51a3e97b19b1.m3u8",
     "state": "GOA",
     "language": "Konkani, Marathi, Hindi",
-    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/#",
+    "epg_url": "",
     "epg_id": "302"
   },
   {
@@ -612,7 +620,7 @@
     "stream_url": "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8",
     "state": "JAMMU & KASHMIR",
     "language": "Dogri, Hindi, Urdu",
-    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/#",
+    "epg_url": "",
     "epg_id": "303"
   },
   {
@@ -899,7 +907,7 @@
     "name": "Akashvani Kargil",
     "stream_url": "https://radio.wavespb.com/live/283b994f330d1e21/283b994f330d1e21.m3u8",
     "state": "LADAKH",
-    "language": "Ladakhi, Hindi​",
+    "language": "Ladakhi, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/251",
     "epg_id": "140"
   },
@@ -907,7 +915,7 @@
     "name": "Akashvani Leh",
     "stream_url": "https://radio.wavespb.com/live/f0dd9a4b04d3df3f/f0dd9a4b04d3df3f.m3u8",
     "state": "LADAKH",
-    "language": "Ladakhi, Hindi​",
+    "language": "Ladakhi, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/365",
     "epg_id": "141"
   },
@@ -915,7 +923,7 @@
     "name": "Akashvani Kavaratti",
     "stream_url": "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8",
     "state": "LAKSHADWEEP",
-    "language": "Malayalam, Hindi​, English",
+    "language": "Malayalam, Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/412",
     "epg_id": "142"
   },
@@ -945,7 +953,7 @@
   },
   {
     "name": "VBS Bhopal",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio248/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/f717aeec095b1dd3/f717aeec095b1dd3.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/329",
@@ -1820,7 +1828,7 @@
     "stream_url": "https://radio.wavespb.com/live/f910c4cf0415b953/f910c4cf0415b953.m3u8",
     "state": "TAMIL NADU",
     "language": "Tamil, English",
-    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/#",
+    "epg_url": "",
     "epg_id": "305"
   },
   {

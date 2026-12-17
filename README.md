@@ -1,12 +1,11 @@
 # Akashvani (All India Radio) Live Stations
 
-Automated daily mirror of All India Radio live stream URLs from `Akashvani` for WebRadio OS.
+Automated daily mirror of All India Radio live stream URLs from [Akashvani](https://akashvani.gov.in/radio/live.php) for WebRadio OS.
 
-<!-- BEGIN: station list -->
-*Last updated: 2026-12-17 03:01:08
+*Last updated: 2026-12-17 03:42:09 UTC*
 
 | Channel Name | Stream URL | State | Language | Programme Guide |
-|--------------|------------|-------|----------|-----------------|
+| --- | --- | --- | --- | --- |
 | Live News 24x7 | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi01/air001_Auto.m3u8) | NATIONAL | Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/128) |
 | Vividh Bharati | [Stream](https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8) | NATIONAL | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/133) |
 | Raagam | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang04/air036_Auto.m3u8) | NATIONAL | Hindi, Tamil, Telugu, Malayalam | [EPG](https://cuesheets.prasarbharati.org/viewsheet/349) |
@@ -14,9 +13,9 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | FM Rainbow Delhi | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi02/air002_Auto.m3u8) | DELHI | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/243) |
 | Indraprastha | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi06/air006_Auto.m3u8) | DELHI | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/247) |
 | VBS Delhi | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi04/air004_Auto.m3u8) | DELHI | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/334) |
-| Akashvani Aaradhana | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi05/air005_Auto.m3u8) | DELHI | Hindi | N/A |
+| Akashvani Aaradhana | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi05/air005_Auto.m3u8) | DELHI | Hindi |  |
 | Akashvani Sri Vijaya Puram (Akashvani Port Blair) | [Stream](https://radio.wavespb.com/live/dc9ff2a05098df5b/dc9ff2a05098df5b.m3u8) | ANDAMAN NICOBAR | Hindi, English, Nicobarese | [EPG](https://cuesheets.prasarbharati.org/viewsheet/345) |
-| Vividh Bharati Vijayapuram | [Stream](https://radio.wavespb.com/live/fbc6b60c0bdf0293/fbc6b60c0bdf0293.m3u8) | ANDAMAN NICOBAR | Hindi, English, Nicobarese | [EPG](https://cuesheets.prasarbharati.org/viewsheet/#) |
+| Vividh Bharati Vijayapuram | [Stream](https://radio.wavespb.com/live/fbc6b60c0bdf0293/fbc6b60c0bdf0293.m3u8) | ANDAMAN NICOBAR | Hindi, English, Nicobarese |  |
 | Akashvani Anantapur | [Stream](https://radio.wavespb.com/live/3bcd83926d6c3cca/3bcd83926d6c3cca.m3u8) | ANDHRA PRADESH | Telugu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/347) |
 | Akashvani Kadapa | [Stream](https://radio.wavespb.com/live/26ec521ec4f7c684/26ec521ec4f7c684.m3u8) | ANDHRA PRADESH | Telugu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/389) |
 | Akashvani Kurnool | [Stream](https://radio.wavespb.com/live/57d77b93b7580e24/57d77b93b7580e24.m3u8) | ANDHRA PRADESH | Telugu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/388) |
@@ -28,7 +27,7 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | VB Telugu Vijayawada | [Stream](https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8) | ANDHRA PRADESH | Telugu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/357) |
 | Akashvani Visakhapatnam | [Stream](https://radio.wavespb.com/live/8362d532bd498fd0/8362d532bd498fd0.m3u8) | ANDHRA PRADESH | Telugu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/283) |
 | FM Rainbow Visakhapatnam | [Stream](https://radio.wavespb.com/live/147314c8aedf4389/147314c8aedf4389.m3u8) | ANDHRA PRADESH | Telugu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/289) |
-| Akashvani Itanagar | [Stream](https://radio.wavespb.com/live/098c57a7f382c0d4/098c57a7f382c0d4.m3u8) | ARUNACHAL PRADESH | Hindi, English​ | [EPG](https://cuesheets.prasarbharati.org/viewsheet/335) |
+| Akashvani Itanagar | [Stream](https://radio.wavespb.com/live/098c57a7f382c0d4/098c57a7f382c0d4.m3u8) | ARUNACHAL PRADESH | Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/335) |
 | FM Arun Itanagar | [Stream](https://radio.wavespb.com/live/174624e09dbdcdde/174624e09dbdcdde.m3u8) | ARUNACHAL PRADESH | Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/336) |
 | Akashvani Pasighat | [Stream](https://radio.wavespb.com/live/464360d5ed44082b/464360d5ed44082b.m3u8) | ARUNACHAL PRADESH | Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/360) |
 | Akashvani Tawang | [Stream](https://radio.wavespb.com/live/0ab7e5a9701ec9e2/0ab7e5a9701ec9e2.m3u8) | ARUNACHAL PRADESH | Monpa, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/592) |
@@ -44,33 +43,33 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | Akashvani Nagaon | [Stream](https://radio.wavespb.com/live/f2619d605f469c55/f2619d605f469c55.m3u8) | ASSAM | Assamese, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/425) |
 | Akashvani Silchar | [Stream](https://radio.wavespb.com/live/389a55127e012f97/389a55127e012f97.m3u8) | ASSAM | Bengali, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/217) |
 | Akashvani Tezpur | [Stream](https://radio.wavespb.com/live/9260e7a38d76ffda/9260e7a38d76ffda.m3u8) | ASSAM | Assamese, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/392) |
-| Akashvani Bhagalpur | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio292/playlist.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/223) |
-| Akashvani Darbhanga | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio160/playlist.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/333) |
-| Akashvani Patna | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio087/playlist.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/337) |
-| FM Rainbow Patna | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio252/playlist.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/338) |
-| VBS Patna | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio251/playlist.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/211) |
-| Akashvani Purnia Bihar | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio147/playlist.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/205) |
+| Akashvani Bhagalpur | [Stream](https://radio.wavespb.com/live/a8c78a8fe3ebebb9/a8c78a8fe3ebebb9.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/223) |
+| Akashvani Darbhanga | [Stream](https://radio.wavespb.com/live/8e074285599ed45d/8e074285599ed45d.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/333) |
+| Akashvani Patna | [Stream](https://radio.wavespb.com/live/c398958b3874b441/c398958b3874b441.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/337) |
+| FM Rainbow Patna | [Stream](https://radio.wavespb.com/live/cef8ad34fec1c9d9/cef8ad34fec1c9d9.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/338) |
+| VBS Patna | [Stream](https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/211) |
+| Akashvani Purnia Bihar | [Stream](https://radio.wavespb.com/live/2d4feb204790b6e3/2d4feb204790b6e3.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/205) |
 | Akashvani Sasaram | [Stream](https://radio.wavespb.com/live/cd626d48acead509/cd626d48acead509.m3u8) | BIHAR | Maithili, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/201) |
 | Akashvani Chandigarh | [Stream](https://radio.wavespb.com/live/db4a912ff7882d9d/db4a912ff7882d9d.m3u8) | CHANDIGARH | Punjabi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/208) |
-| Akashvani Ambikapur | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio086/playlist.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/176) |
+| Akashvani Ambikapur | [Stream](https://radio.wavespb.com/live/d212d057ad2d0fcb/d212d057ad2d0fcb.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/176) |
 | Akashvani Bilaspur | [Stream](https://radio.wavespb.com/live/10dd6162d75fb6a4/10dd6162d75fb6a4.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/316) |
-| Akashvani Jagdalpur | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio201/playlist.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/313) |
-| Akashvani Raigarh | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio196/playlist.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/204) |
+| Akashvani Jagdalpur | [Stream](https://radio.wavespb.com/live/aa855ed471f04f02/aa855ed471f04f02.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/313) |
+| Akashvani Raigarh | [Stream](https://radio.wavespb.com/live/23671ec22696bc20/23671ec22696bc20.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/204) |
 | Akashvani Chhattisgarh | [Stream](https://radio.wavespb.com/live/5ed52a2deec8534e/5ed52a2deec8534e.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/319) |
-| VBS Raipur | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio279/playlist.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/320) |
-| Akashvani Saraipali | [Stream](https://radio.wavespb.com/live/5ed52a2deec8534e/5ed52a2deec8534e.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | N/A |
+| VBS Raipur | [Stream](https://radio.wavespb.com/live/425403fbfe2280f4/425403fbfe2280f4.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/320) |
+| Akashvani Saraipali | [Stream](https://radio.wavespb.com/live/5ed52a2deec8534e/5ed52a2deec8534e.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi |  |
 | Akashvani Daman | [Stream](https://radio.wavespb.com/live/c124a58382e75a46/c124a58382e75a46.m3u8) | DAMAN AND DIU | Gujarati, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/260) |
-| Akashvani Mhadei Panaji | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio049/playlist.m3u8) | GOA | Konkani, Marathi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/288) |
-| VBS Panaji | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio280/playlist.m3u8) | GOA | Konkani, Marathi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/334) |
-| VBS Panaji | [Stream](https://radio.wavespb.com/live/39dd51a3e97b19b1/39dd51a3e97b19b1.m3u8) | GOA | Konkani, Marathi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/#) |
+| Akashvani Mhadei Panaji | [Stream](https://radio.wavespb.com/live/029a89eb18474dbd/029a89eb18474dbd.m3u8) | GOA | Konkani, Marathi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/288) |
+| VBS Panaji | [Stream](https://radio.wavespb.com/live/b81bbbde96b8e2b9/b81bbbde96b8e2b9.m3u8) | GOA | Konkani, Marathi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/334) |
+| FM Rainbow Goa | [Stream](https://radio.wavespb.com/live/39dd51a3e97b19b1/39dd51a3e97b19b1.m3u8) | GOA | Konkani, Marathi, Hindi |  |
 | Akashwani Gujarati | [Stream](https://radio.wavespb.com/live/8a1bb2ca9d2a6741/8a1bb2ca9d2a6741.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/135) |
 | VBS Ahmedabad | [Stream](https://radio.wavespb.com/live/983903b6acb669f3/983903b6acb669f3.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/339) |
 | Akashvani Ahwa | [Stream](https://radio.wavespb.com/live/0b169b8c30f2f151/0b169b8c30f2f151.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/529) |
-| Akashvani Bhuj | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio195/playlist.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/292) |
+| Akashvani Bhuj | [Stream](https://radio.wavespb.com/live/39f1810f00b8172a/39f1810f00b8172a.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/292) |
 | Akashvani Godhra | [Stream](https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/307) |
-| Akashvani Himmatnagar | [Stream](https://radio.wavespb.com/live/76ca5a0d02d6ba94/76ca5a0d02d6ba94.m3u8) | GUJARAT | Gujarati, Hindi | N/A |
-| Akashvani Rajkot | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio155/playlist.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/153) |
-| VBS Rajkot | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio156/playlist.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/154) |
+| Akashvani Himmatnagar | [Stream](https://radio.wavespb.com/live/76ca5a0d02d6ba94/76ca5a0d02d6ba94.m3u8) | GUJARAT | Gujarati, Hindi |  |
+| Akashvani Rajkot | [Stream](https://radio.wavespb.com/live/a70ba921067c93ce/a70ba921067c93ce.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/153) |
+| VBS Rajkot | [Stream](https://radio.wavespb.com/live/0387680fa6c6da33/0387680fa6c6da33.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/154) |
 | Akashvani Surat | [Stream](https://radio.wavespb.com/live/fc6ce69c53a3d739/fc6ce69c53a3d739.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/175) |
 | Akashvani Vadodara | [Stream](https://radio.wavespb.com/live/e1c63b2c2b58921f/e1c63b2c2b58921f.m3u8) | GUJARAT | Gujarati, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/146) |
 | Akashvani Hisar | [Stream](https://radio.wavespb.com/live/d3f37eacc0dc6495/d3f37eacc0dc6495.m3u8) | HARYANA | Haryanvi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/225) |
@@ -84,7 +83,7 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | Akashvani Jammu | [Stream](https://radio.wavespb.com/live/42c7dca503e95fec/42c7dca503e95fec.m3u8) | JAMMU & KASHMIR | Dogri, Hindi, Urdu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/265) |
 | Akashvani Kathua | [Stream](https://radio.wavespb.com/live/b4173082e8f5e716/b4173082e8f5e716.m3u8) | JAMMU & KASHMIR | Dogri, Hindi, Urdu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/291) |
 | Akashvani Srinagar | [Stream](https://radio.wavespb.com/live/01e2be674a0543a6/01e2be674a0543a6.m3u8) | JAMMU & KASHMIR | Dogri, Hindi, Urdu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/214) |
-| Akashvani Poonch | [Stream](https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8) | JAMMU & KASHMIR | Dogri, Hindi, Urdu | [EPG](https://cuesheets.prasarbharati.org/viewsheet/#) |
+| Akashvani Poonch | [Stream](https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8) | JAMMU & KASHMIR | Dogri, Hindi, Urdu |  |
 | Akashvani Chaibasa | [Stream](https://radio.wavespb.com/live/4b077b809c20f314/4b077b809c20f314.m3u8) | JHARKHAND | Nagpuri, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/460) |
 | Akashvani Daltonganj | [Stream](https://radio.wavespb.com/live/d94a676236c31713/d94a676236c31713.m3u8) | JHARKHAND | Nagpuri, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/405) |
 | Akashvani Hazaribagh | [Stream](https://radio.wavespb.com/live/db054b48293b8eb4/db054b48293b8eb4.m3u8) | JHARKHAND | Nagpuri, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/493) |
@@ -95,61 +94,61 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | VBS Ranchi | [Stream](https://radio.wavespb.com/live/d839e1ea3f3fd644/d839e1ea3f3fd644.m3u8) | JHARKHAND | Nagpuri, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/488) |
 | Akashvani Bellari | [Stream](https://radio.wavespb.com/live/5a457983e1e7e12f/5a457983e1e7e12f.m3u8) | KARNATAKA | Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/403) |
 | Akashvani Karnataka | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang01/air033_Auto.m3u8) | KARNATAKA | Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/249) |
-| Amrutvarshini | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang05/air037_Auto.m3u8) | KARNATAKA | Kannada, Hindi, English | N/A |
+| Amrutvarshini | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang05/air037_Auto.m3u8) | KARNATAKA | Kannada, Hindi, English |  |
 | Rainbow Kannada Kaamanbilu | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang02/air034_Auto.m3u8) | KARNATAKA | Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/355) |
 | VB KANNADA | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang03/air035_Auto.m3u8) | KARNATAKA | Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/290) |
 | Akashvani Bhadravati | [Stream](https://radio.wavespb.com/live/ad5b1f0e1fd2e000/ad5b1f0e1fd2e000.m3u8) | KARNATAKA | Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/369) |
-| Akashvani Bijapur | [Stream](https://radio.wavespb.com/live/8a8894314ac7be31/8a8894314ac7be31.m3u8) | KARNATAKA | Kannada, Hindi, English | N/A |
+| Akashvani Bijapur | [Stream](https://radio.wavespb.com/live/8a8894314ac7be31/8a8894314ac7be31.m3u8) | KARNATAKA | Kannada, Hindi, English |  |
 | Akashvani Chitradurga | [Stream](https://radio.wavespb.com/live/c0b739e6443d99be/c0b739e6443d99be.m3u8) | KARNATAKA | Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/386) |
 | Akashvani Dharwad | [Stream](https://radio.wavespb.com/live/449dcf0b33491e65/449dcf0b33491e65.m3u8) | KARNATAKA | Kannada, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/472) |
-| Akashvani Kalaburgi (Gulbarga) | [Stream](https://radio.wavespb.com/live/9b085f63b2c25275/9b085f63b2c25275.m3u8) | KARNATAKA | Kannada, Hindi, English | N/A |
+| Akashvani Kalaburgi (Gulbarga) | [Stream](https://radio.wavespb.com/live/9b085f63b2c25275/9b085f63b2c25275.m3u8) | KARNATAKA | Kannada, Hindi, English |  |
 | Akashvani Hassan | [Stream](https://radio.wavespb.com/live/9b1044084099f01c/9b1044084099f01c.m3u8) | KARNATAKA | Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/379) |
 | Akashvani Hospet | [Stream](https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8) | KARNATAKA | Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/277) |
-| Akashvani Karwar | [Stream](https://radio.wavespb.com/live/723ab703b250900f/723ab703b250900f.m3u8) | KARNATAKA | Kannada, Hindi, English | N/A |
+| Akashvani Karwar | [Stream](https://radio.wavespb.com/live/723ab703b250900f/723ab703b250900f.m3u8) | KARNATAKA | Kannada, Hindi, English |  |
 | Akashvani Mysuru | [Stream](https://radio.wavespb.com/live/9d18e57ddfb1d4b4/9d18e57ddfb1d4b4.m3u8) | KARNATAKA | Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/350) |
 | Akashvani Mangalore | [Stream](https://radio.wavespb.com/live/3c522579906d4dcb/3c522579906d4dcb.m3u8) | KARNATAKA | Tulu, Kannada, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/344) |
-| Akashvani Madikeri | [Stream](https://radio.wavespb.com/live/5f58506ab7d090ec/5f58506ab7d090ec.m3u8) | KARNATAKA | Kannada, Hindi, English | N/A |
-| Akashvani Raichur | [Stream](https://radio.wavespb.com/live/e39bab8a1a843e9e/e39bab8a1a843e9e.m3u8) | KARNATAKA | Kannada, Hindi, English | N/A |
+| Akashvani Madikeri | [Stream](https://radio.wavespb.com/live/5f58506ab7d090ec/5f58506ab7d090ec.m3u8) | KARNATAKA | Kannada, Hindi, English |  |
+| Akashvani Raichur | [Stream](https://radio.wavespb.com/live/e39bab8a1a843e9e/e39bab8a1a843e9e.m3u8) | KARNATAKA | Kannada, Hindi, English |  |
 | Akashvani Devikulam | [Stream](https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8) | KERALA | Malayalam, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/188) |
 | Akashvani Kannur | [Stream](https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8) | KERALA | Malayalam, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/322) |
 | FM Rainbow Kochi | [Stream](https://radio.wavespb.com/live/7df6f2a8c3c4d33b/7df6f2a8c3c4d33b.m3u8) | KERALA | Malayalam, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/430) |
 | Akashvani Kochi | [Stream](https://radio.wavespb.com/live/70400e7510e87cdf/70400e7510e87cdf.m3u8) | KERALA | Malayalam, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/329) |
-| Akashvani Calicut | [Stream](https://radio.wavespb.com/live/8321393de70015fc/8321393de70015fc.m3u8) | KERALA | Malayalam, English | N/A |
+| Akashvani Calicut | [Stream](https://radio.wavespb.com/live/8321393de70015fc/8321393de70015fc.m3u8) | KERALA | Malayalam, English |  |
 | Akashvani Kozhikode Real FM | [Stream](https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8) | KERALA | Malayalam, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/197) |
 | Akashvani Manjeri | [Stream](https://radio.wavespb.com/live/58390a2ed33cea4a/58390a2ed33cea4a.m3u8) | KERALA | Malayalam, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/302) |
 | Akashvani Thrissur | [Stream](https://radio.wavespb.com/live/f70fdeca437dc326/f70fdeca437dc326.m3u8) | KERALA | Malayalam, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/224) |
 | Akashvani Kerala | [Stream](https://radio.wavespb.com/live/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8) | KERALA | Malayalam, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/188) |
-| VB MALAYALAM | [Stream](https://radio.wavespb.com/live/ad3a8436a329e2d6/ad3a8436a329e2d6.m3u8) | KERALA | Malayalam, English | N/A |
-| Akashvani Kargil | [Stream](https://radio.wavespb.com/live/283b994f330d1e21/283b994f330d1e21.m3u8) | LADAKH | Ladakhi, Hindi​ | [EPG](https://cuesheets.prasarbharati.org/viewsheet/251) |
-| Akashvani Leh | [Stream](https://radio.wavespb.com/live/f0dd9a4b04d3df3f/f0dd9a4b04d3df3f.m3u8) | LADAKH | Ladakhi, Hindi​ | [EPG](https://cuesheets.prasarbharati.org/viewsheet/365) |
-| Akashvani Kavaratti | [Stream](https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8) | LAKSHADWEEP | Malayalam, Hindi​, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/412) |
+| VB MALAYALAM | [Stream](https://radio.wavespb.com/live/ad3a8436a329e2d6/ad3a8436a329e2d6.m3u8) | KERALA | Malayalam, English |  |
+| Akashvani Kargil | [Stream](https://radio.wavespb.com/live/283b994f330d1e21/283b994f330d1e21.m3u8) | LADAKH | Ladakhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/251) |
+| Akashvani Leh | [Stream](https://radio.wavespb.com/live/f0dd9a4b04d3df3f/f0dd9a4b04d3df3f.m3u8) | LADAKH | Ladakhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/365) |
+| Akashvani Kavaratti | [Stream](https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8) | LAKSHADWEEP | Malayalam, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/412) |
 | Akashvani Balaghat | [Stream](https://radio.wavespb.com/live/971411cf78525ddb/971411cf78525ddb.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/293) |
-| Akashvani Betul | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio108/playlist.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/324) |
-| Akashvani Bhopal | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio146/playlist.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/246) |
-| VBS Bhopal | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio248/playlist.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/329) |
-| Akashvani Chhatarpur | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio104/playlist.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/274) |
+| Akashvani Betul | [Stream](https://radio.wavespb.com/live/4cfe5f1045c8a0d9/4cfe5f1045c8a0d9.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/324) |
+| Akashvani Bhopal | [Stream](https://radio.wavespb.com/live/db4d6ae2847afb5e/db4d6ae2847afb5e.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/246) |
+| VBS Bhopal | [Stream](https://radio.wavespb.com/live/f717aeec095b1dd3/f717aeec095b1dd3.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/329) |
+| Akashvani Chhatarpur | [Stream](https://radio.wavespb.com/live/f2085bd3baa1df6e/f2085bd3baa1df6e.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/274) |
 | Akashvani Chhindwara | [Stream](https://radio.wavespb.com/live/cd036f6c29b7c386/cd036f6c29b7c386.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/195) |
 | Akashvani Guna | [Stream](https://radio.wavespb.com/live/e1d62b96207fe4b7/e1d62b96207fe4b7.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/421) |
 | Akashvani Gwalior | [Stream](https://radio.wavespb.com/live/4934ba16034cf481/4934ba16034cf481.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/310) |
-| Akashvani Indore | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio212/playlist.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/253) |
-| VBS Indore | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio241/playlist.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/255) |
-| Akashvani Jabalpur | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio167/playlist.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/306) |
-| Akashvani Jabalpur FM | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio240/playlist.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/306) |
+| Akashvani Indore | [Stream](https://radio.wavespb.com/live/da462cf24c40a65a/da462cf24c40a65a.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/253) |
+| VBS Indore | [Stream](https://radio.wavespb.com/live/69e63fd82c38e06a/69e63fd82c38e06a.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/255) |
+| Akashvani Jabalpur | [Stream](https://radio.wavespb.com/live/ccb18878a5e0399a/ccb18878a5e0399a.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/306) |
+| Akashvani Jabalpur FM | [Stream](https://radio.wavespb.com/live/aacc7664f1a72d2b/aacc7664f1a72d2b.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/306) |
 | Akashvani Khandwa | [Stream](https://radio.wavespb.com/live/76260628792d0528/76260628792d0528.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/252) |
-| Akashvani Rewa | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio225/playlist.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/273) |
+| Akashvani Rewa | [Stream](https://radio.wavespb.com/live/f1fadabe736fb80d/f1fadabe736fb80d.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/273) |
 | Akashvani Sagar | [Stream](https://radio.wavespb.com/live/b60eae3df5a29197/b60eae3df5a29197.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/305) |
 | Akashvani Shahdol | [Stream](https://radio.wavespb.com/live/0f046e291da2017b/0f046e291da2017b.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/317) |
 | Akashvani Shivpuri | [Stream](https://radio.wavespb.com/live/db8c03f2dcb2e896/db8c03f2dcb2e896.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/250) |
-| Akashvani Ujjain | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8) | MADHYA PRADESH | Hindi | N/A |
+| Akashvani Ujjain | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8) | MADHYA PRADESH | Hindi |  |
 | Akashvani Ahilyanagar (Ahmednagar) | [Stream](https://radio.wavespb.com/live/e52945b98fa63678/e52945b98fa63678.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/182) |
 | Akashvani Akola | [Stream](https://radio.wavespb.com/live/5dd27f81c839f0f5/5dd27f81c839f0f5.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/262) |
 | Akashvani Amravati | [Stream](https://radio.wavespb.com/live/662185c15bea296f/662185c15bea296f.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/173) |
-| Akashvani Chhatrapati Sambhaji Nagar | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio065/playlist.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/268) |
+| Akashvani Chhatrapati Sambhaji Nagar | [Stream](https://radio.wavespb.com/live/0aa149c510dd74a3/0aa149c510dd74a3.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/268) |
 | Akashvani Beed | [Stream](https://radio.wavespb.com/live/3f62bdf39635ed61/3f62bdf39635ed61.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/181) |
 | Akashvani Chandrapur | [Stream](https://radio.wavespb.com/live/8469b942291df38f/8469b942291df38f.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/286) |
 | Akashvani Dhule | [Stream](https://radio.wavespb.com/live/c0040b54233d76a1/c0040b54233d76a1.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/134) |
 | Akashvani Jalgaon | [Stream](https://radio.wavespb.com/live/bd41e24a31710397/bd41e24a31710397.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/309) |
-| Akashvani Kolhapur | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/137) |
+| Akashvani Kolhapur | [Stream](https://radio.wavespb.com/live/7f050cef66718f7a/7f050cef66718f7a.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/137) |
 | Akashvani Marathi Mumbai Asmita | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum04/air052_Auto.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/126) |
 | FM Gold Mumbai | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum01/air049_Auto.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/128) |
 | FM Rainbow Mumbai | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum02/air050_Auto.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/129) |
@@ -159,13 +158,13 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | Akashvani Nagpur | [Stream](https://radio.wavespb.com/live/84ad8273437552d7/84ad8273437552d7.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/138) |
 | Akashvani Nanded | [Stream](https://radio.wavespb.com/live/111df0bc650820de/111df0bc650820de.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/226) |
 | Akashvani Nasik | [Stream](https://radio.wavespb.com/live/810a1db2ef684745/810a1db2ef684745.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/155) |
-| Akashvani Dharashiv | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio132/playlist.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/161) |
+| Akashvani Dharashiv | [Stream](https://radio.wavespb.com/live/9292ab34adae1d38/9292ab34adae1d38.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/161) |
 | Akashvani Parbhani | [Stream](https://radio.wavespb.com/live/825fdd17744384f5/825fdd17744384f5.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/583) |
 | Akashvani Pune | [Stream](https://radio.wavespb.com/live/39d650ca0476a1fe/39d650ca0476a1fe.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/162) |
-| Akashvani Pune FM | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio013/playlist.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/171) |
+| Akashvani Pune FM | [Stream](https://radio.wavespb.com/live/7b3a089ab67dcf3c/7b3a089ab67dcf3c.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/171) |
 | Akashvani Ratnagiri | [Stream](https://radio.wavespb.com/live/615b82703c7e8a4c/615b82703c7e8a4c.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/170) |
 | Akashvani Sindhudurg | [Stream](https://radio.wavespb.com/live/77aa8f10f47897a3/77aa8f10f47897a3.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/406) |
-| Akashvani Sangli | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio106/playlist.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/279) |
+| Akashvani Sangli | [Stream](https://radio.wavespb.com/live/545fd5bb6cc5929b/545fd5bb6cc5929b.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/279) |
 | Akashvani Satara | [Stream](https://radio.wavespb.com/live/6878cc031c86befd/6878cc031c86befd.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/142) |
 | Akashvani Solapur | [Stream](https://radio.wavespb.com/live/2792d5e06dbdc800/2792d5e06dbdc800.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/272) |
 | Akashvani Yavatmal | [Stream](https://radio.wavespb.com/live/b8a30c8945577840/b8a30c8945577840.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/270) |
@@ -185,8 +184,8 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | FM Tragopan Kohima | [Stream](https://radio.wavespb.com/live/fff99886b825e2ae/fff99886b825e2ae.m3u8) | NAGALAND | Nagamese, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/244) |
 | Akashvani Baripada | [Stream](https://radio.wavespb.com/live/9a5be453a1319cad/9a5be453a1319cad.m3u8) | ODISHA | Odia, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/418) |
 | Akashvani Berhampur | [Stream](https://radio.wavespb.com/live/9ff9e2581893d28d/9ff9e2581893d28d.m3u8) | ODISHA | Odia, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/409) |
-| Akashvani Bhawanipatna | [Stream](https://radio.wavespb.com/live/01249e3a4e4625bf/01249e3a4e4625bf.m3u8) | ODISHA | Odia, Hindi | N/A |
-| Akashvani Balangir | [Stream](https://radio.wavespb.com/live/6a8a1c15dc441c4e/6a8a1c15dc441c4e.m3u8) | ODISHA | Odia, Hindi | N/A |
+| Akashvani Bhawanipatna | [Stream](https://radio.wavespb.com/live/01249e3a4e4625bf/01249e3a4e4625bf.m3u8) | ODISHA | Odia, Hindi |  |
+| Akashvani Balangir | [Stream](https://radio.wavespb.com/live/6a8a1c15dc441c4e/6a8a1c15dc441c4e.m3u8) | ODISHA | Odia, Hindi |  |
 | Akashvani Cuttack | [Stream](https://radio.wavespb.com/live/fbcc67ea837b6ea7/fbcc67ea837b6ea7.m3u8) | ODISHA | Odia, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/180) |
 | FM Rainbow Cuttack | [Stream](https://radio.wavespb.com/live/e0ad71c249a45867/e0ad71c249a45867.m3u8) | ODISHA | Odia, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/374) |
 | VBS Cuttack | [Stream](https://radio.wavespb.com/live/cde7bdd265f54e70/cde7bdd265f54e70.m3u8) | ODISHA | Odia, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/343) |
@@ -201,12 +200,12 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | Akashvani Puducherry | [Stream](https://radio.wavespb.com/live/6b93ba50696fddcd/6b93ba50696fddcd.m3u8) | PUDUCHERRY | Tamil, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/373) |
 | FM Rainbow Puducherry | [Stream](https://radio.wavespb.com/live/0e2a3509c6d25e11/0e2a3509c6d25e11.m3u8) | PUDUCHERRY | Tamil, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/373) |
 | Akashvani Bhatinda | [Stream](https://radio.wavespb.com/live/8651d3d0c2021750/8651d3d0c2021750.m3u8) | PUNJAB | Punjabi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/509) |
-| Akashvani Punjabi | [Stream](https://radio.wavespb.com/live/5adc4acbbdd1f6cf/5adc4acbbdd1f6cf.m3u8) | PUNJAB | Punjabi, Hindi | N/A |
+| Akashvani Punjabi | [Stream](https://radio.wavespb.com/live/5adc4acbbdd1f6cf/5adc4acbbdd1f6cf.m3u8) | PUNJAB | Punjabi, Hindi |  |
 | FM Rainbow Jalandhar | [Stream](https://radio.wavespb.com/live/027744169f5fad66/027744169f5fad66.m3u8) | PUNJAB | Punjabi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/237) |
 | Akashvani Patiala | [Stream](https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8) | PUNJAB | Punjabi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/230) |
 | Akashvani Ludhiana | [Stream](https://radio.wavespb.com/live/1a7150879f9e362c/1a7150879f9e362c.m3u8) | PUNJAB | Punjabi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/535) |
 | Akashvani Alwar | [Stream](https://radio.wavespb.com/live/67a9516c2ccd3fd5/67a9516c2ccd3fd5.m3u8) | RAJASTHAN | Rajasthani, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/172) |
-| Akashvani Banswara | [Stream](https://radio.wavespb.com/live/775687c68323aecb/775687c68323aecb.m3u8) | RAJASTHAN | Rajasthani, Hindi | N/A |
+| Akashvani Banswara | [Stream](https://radio.wavespb.com/live/775687c68323aecb/775687c68323aecb.m3u8) | RAJASTHAN | Rajasthani, Hindi |  |
 | Akashvani Barmer | [Stream](https://radio.wavespb.com/live/a19c91113515497c/a19c91113515497c.m3u8) | RAJASTHAN | Rajasthani, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/325) |
 | Akashvani Bikaner | [Stream](https://radio.wavespb.com/live/e2588cb0ff825cd9/e2588cb0ff825cd9.m3u8) | RAJASTHAN | Rajasthani, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/169) |
 | Akashvani Chittorgarh | [Stream](https://radio.wavespb.com/live/227618c9892db107/227618c9892db107.m3u8) | RAJASTHAN | Rajasthani, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/151) |
@@ -235,7 +234,7 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | Akashvani Dharmapuri | [Stream](https://radio.wavespb.com/live/36378083c1be092b/36378083c1be092b.m3u8) | TAMIL NADU | Tamil, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/624) |
 | Akashvani Kodaikanal | [Stream](https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8) | TAMIL NADU | Tamil, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/256) |
 | Akashvani Madurai | [Stream](https://radio.wavespb.com/live/5c28fdbb318c1f13/5c28fdbb318c1f13.m3u8) | TAMIL NADU | Tamil, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/385) |
-| Akashvani Madurai FM | [Stream](https://radio.wavespb.com/live/f910c4cf0415b953/f910c4cf0415b953.m3u8) | TAMIL NADU | Tamil, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/#) |
+| Akashvani Madurai FM | [Stream](https://radio.wavespb.com/live/f910c4cf0415b953/f910c4cf0415b953.m3u8) | TAMIL NADU | Tamil, English |  |
 | FM Nagercoil Kumari | [Stream](https://radio.wavespb.com/live/10c64309264eb009/10c64309264eb009.m3u8) | TAMIL NADU | Tamil, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/342) |
 | Akashvani Ooty | [Stream](https://radio.wavespb.com/live/e2ac3971fdada7d1/e2ac3971fdada7d1.m3u8) | TAMIL NADU | Tamil, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/156) |
 | Akashvani Tiruchirappalli | [Stream](https://radio.wavespb.com/live/bd8f073da8cde368/bd8f073da8cde368.m3u8) | TAMIL NADU | Tamil, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/198) |
@@ -273,15 +272,14 @@ Automated daily mirror of All India Radio live stream URLs from `Akashvani` for 
 | Akashvani Almora | [Stream](https://radio.wavespb.com/live/38719309b3b91cdc/38719309b3b91cdc.m3u8) | UTTARAKHAND | Garhwali, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/326) |
 | Akashvani Dehradun | [Stream](https://radio.wavespb.com/live/355939733d28e2e7/355939733d28e2e7.m3u8) | UTTARAKHAND | Garhwali, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/408) |
 | Akashvani Pauri | [Stream](https://radio.wavespb.com/live/101ea47cdd9c59df/101ea47cdd9c59df.m3u8) | UTTARAKHAND | Garhwali, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/306) |
-| Akashvani Bangla | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol07/air071_Auto.m3u8) | WEST BENGAL | Bengali | N/A |
-| Akashvani Kolkata Geetanjali | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol01/air065_Auto.m3u8) | WEST BENGAL | Bengali | N/A |
-| Akashvani Kolkata Sanchayita | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol02/air066_Auto.m3u8) | WEST BENGAL | Bengali | N/A |
-| FM Gold Kolkata | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol06/air070_Auto.m3u8) | WEST BENGAL | Bengali, Hindi, English | N/A |
-| FM Rainbow Kolkata | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol05/air069_Auto.m3u8) | WEST BENGAL | Bengali, Hindi, English | N/A |
+| Akashvani Bangla | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol07/air071_Auto.m3u8) | WEST BENGAL | Bengali |  |
+| Akashvani Kolkata Geetanjali | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol01/air065_Auto.m3u8) | WEST BENGAL | Bengali |  |
+| Akashvani Kolkata Sanchayita | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol02/air066_Auto.m3u8) | WEST BENGAL | Bengali |  |
+| FM Gold Kolkata | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol06/air070_Auto.m3u8) | WEST BENGAL | Bengali, Hindi, English |  |
+| FM Rainbow Kolkata | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol05/air069_Auto.m3u8) | WEST BENGAL | Bengali, Hindi, English |  |
 | VBS Kolkata | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol04/air068_Auto.m3u8) | WEST BENGAL | Bengali, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/413) |
 | Akashvani Kurseong | [Stream](https://radio.wavespb.com/live/1f781b48497e67d3/1f781b48497e67d3.m3u8) | WEST BENGAL | Bengali | [EPG](https://cuesheets.prasarbharati.org/viewsheet/287) |
-| Akashvani Murshidabad | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio169/playlist.m3u8) | WEST BENGAL | Bengali | N/A |
-| Akashvani Shantiniketan | [Stream](https://radio.wavespb.com/live/66249dfecaf80241/66249dfecaf80241.m3u8) | WEST BENGAL | Bengali | N/A |
-| Akashvani Maitree | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol03/air067_Auto.m3u8) | WEST BENGAL | Bengali | N/A |
+| Akashvani Murshidabad | [Stream](https://radio.wavespb.com/live/47a45f818dd9203b/47a45f818dd9203b.m3u8) | WEST BENGAL | Bengali |  |
+| Akashvani Shantiniketan | [Stream](https://radio.wavespb.com/live/66249dfecaf80241/66249dfecaf80241.m3u8) | WEST BENGAL | Bengali |  |
+| Akashvani Maitree | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol03/air067_Auto.m3u8) | WEST BENGAL | Bengali |  |
 | Akashvani Siliguri | [Stream](https://radio.wavespb.com/live/165856ba98ca031a/165856ba98ca031a.m3u8) | WEST BENGAL | Bengali | [EPG](https://cuesheets.prasarbharati.org/viewsheet/482) |
-<!-- END: station list -->
