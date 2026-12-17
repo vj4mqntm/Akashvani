@@ -1,1 +1,254 @@
-[]
+[
+  {
+    "name": "Akashvani Darbhanga",
+    "stream_url": "https://radio.wavespb.com/live/8e074285599ed45d/8e074285599ed45d.m3u8",
+    "state": "BIHAR",
+    "language": "Maithili, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/333",
+    "epg_id": "69",
+    "override": true
+  },
+  {
+    "name": "Akashvani Ambikapur",
+    "stream_url": "https://radio.wavespb.com/live/d212d057ad2d0fcb/d212d057ad2d0fcb.m3u8",
+    "state": "CHHATISGARH",
+    "language": "Chhattisgarhi, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/176",
+    "epg_id": "76",
+    "override": true
+  },
+  {
+    "name": "Akashvani Jagdalpur",
+    "stream_url": "https://radio.wavespb.com/live/aa855ed471f04f02/aa855ed471f04f02.m3u8",
+    "state": "CHHATISGARH",
+    "language": "Chhattisgarhi, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/313",
+    "epg_id": "78",
+    "override": true
+  },
+  {
+    "name": "Akashvani Rajkot",
+    "stream_url": "https://radio.wavespb.com/live/a70ba921067c93ce/a70ba921067c93ce.m3u8",
+    "state": "GUJARAT",
+    "language": "Gujarati, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/153",
+    "epg_id": "91",
+    "override": true
+  },
+  {
+    "name": "Akashvani Betul",
+    "stream_url": "https://radio.wavespb.com/live/4cfe5f1045c8a0d9/4cfe5f1045c8a0d9.m3u8",
+    "state": "MADHYA PRADESH",
+    "language": "Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/324",
+    "epg_id": "144",
+    "override": true
+  },
+  {
+    "name": "Akashvani Chhatarpur",
+    "stream_url": "https://radio.wavespb.com/live/f2085bd3baa1df6e/f2085bd3baa1df6e.m3u8",
+    "state": "MADHYA PRADESH",
+    "language": "Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/274",
+    "epg_id": "147",
+    "override": true
+  },
+  {
+    "name": "Akashvani Jabalpur FM",
+    "stream_url": "https://radio.wavespb.com/live/aacc7664f1a72d2b/aacc7664f1a72d2b.m3u8",
+    "state": "MADHYA PRADESH",
+    "language": "Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/306",
+    "epg_id": "154",
+    "override": true
+  },
+  {
+    "name": "Akashvani Rewa",
+    "stream_url": "https://radio.wavespb.com/live/f1fadabe736fb80d/f1fadabe736fb80d.m3u8",
+    "state": "MADHYA PRADESH",
+    "language": "Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/273",
+    "epg_id": "156",
+    "override": true
+  },
+  {
+    "name": "Akashvani Chhatrapati Sambhaji Nagar",
+    "stream_url": "https://radio.wavespb.com/live/0aa149c510dd74a3/0aa149c510dd74a3.m3u8",
+    "state": "MAHARASHTRA",
+    "language": "Marathi, Hindi, English",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/268",
+    "epg_id": "163",
+    "override": true
+  },
+  {
+    "name": "Akashvani Dharashiv",
+    "stream_url": "https://radio.wavespb.com/live/9292ab34adae1d38/9292ab34adae1d38.m3u8",
+    "state": "MAHARASHTRA",
+    "language": "Marathi, Hindi, English",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/161",
+    "epg_id": "177",
+    "override": true
+  },
+  {
+    "name": "Akashvani Pune FM",
+    "stream_url": "https://radio.wavespb.com/live/7b3a089ab67dcf3c/7b3a089ab67dcf3c.m3u8",
+    "state": "MAHARASHTRA",
+    "language": "Marathi, Hindi, English",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/171",
+    "epg_id": "180",
+    "override": true
+  },
+  {
+    "name": "Akashvani Sangli",
+    "stream_url": "https://radio.wavespb.com/live/545fd5bb6cc5929b/545fd5bb6cc5929b.m3u8",
+    "state": "MAHARASHTRA",
+    "language": "Marathi, Hindi, English",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/279",
+    "epg_id": "183",
+    "override": true
+  },
+  {
+    "name": "Akashvani Murshidabad",
+    "stream_url": "https://radio.wavespb.com/live/47a45f818dd9203b/47a45f818dd9203b.m3u8",
+    "state": "WEST BENGAL",
+    "language": "Bengali",
+    "epg_url": "",
+    "epg_id": "290",
+    "override": true
+  },
+  {
+    "name": "Akashvani Bhagalpur",
+    "stream_url": "https://radio.wavespb.com/live/a8c78a8fe3ebebb9/a8c78a8fe3ebebb9.m3u8",
+    "state": "BIHAR",
+    "language": "Maithili, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/223",
+    "epg_id": "68",
+    "override": true
+  },
+  {
+    "name": "Akashvani Patna",
+    "stream_url": "https://radio.wavespb.com/live/c398958b3874b441/c398958b3874b441.m3u8",
+    "state": "BIHAR",
+    "language": "Maithili, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/337",
+    "epg_id": "70",
+    "override": true
+  },
+  {
+    "name": "FM Rainbow Patna",
+    "stream_url": "https://radio.wavespb.com/live/cef8ad34fec1c9d9/cef8ad34fec1c9d9.m3u8",
+    "state": "BIHAR",
+    "language": "Maithili, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/338",
+    "epg_id": "71",
+    "override": true
+  },
+  {
+    "name": "VBS Patna",
+    "stream_url": "https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8",
+    "state": "BIHAR",
+    "language": "Maithili, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/211",
+    "epg_id": "72",
+    "override": true
+  },
+  {
+    "name": "Akashvani Purnia Bihar",
+    "stream_url": "https://radio.wavespb.com/live/2d4feb204790b6e3/2d4feb204790b6e3.m3u8",
+    "state": "BIHAR",
+    "language": "Maithili, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/205",
+    "epg_id": "73",
+    "override": true
+  },
+  {
+    "name": "Akashvani Raigarh",
+    "stream_url": "https://radio.wavespb.com/live/23671ec22696bc20/23671ec22696bc20.m3u8",
+    "state": "CHHATISGARH",
+    "language": "Chhattisgarhi, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/204",
+    "epg_id": "79",
+    "override": true
+  },
+  {
+    "name": "VBS Raipur",
+    "stream_url": "https://radio.wavespb.com/live/425403fbfe2280f4/425403fbfe2280f4.m3u8",
+    "state": "CHHATISGARH",
+    "language": "Chhattisgarhi, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/320",
+    "epg_id": "81",
+    "override": true
+  },
+  {
+    "name": "Akashvani Mhadei Panaji",
+    "stream_url": "https://radio.wavespb.com/live/029a89eb18474dbd/029a89eb18474dbd.m3u8",
+    "state": "GOA",
+    "language": "Konkani, Marathi, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/288",
+    "epg_id": "84",
+    "override": true
+  },
+  {
+    "name": "Akashvani Bhuj",
+    "stream_url": "https://radio.wavespb.com/live/39f1810f00b8172a/39f1810f00b8172a.m3u8",
+    "state": "GUJARAT",
+    "language": "Gujarati, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/292",
+    "epg_id": "88",
+    "override": true
+  },
+  {
+    "name": "VBS Rajkot",
+    "stream_url": "https://radio.wavespb.com/live/0387680fa6c6da33/0387680fa6c6da33.m3u8",
+    "state": "GUJARAT",
+    "language": "Gujarati, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/154",
+    "epg_id": "92",
+    "override": true
+  },
+  {
+    "name": "Akashvani Bhopal",
+    "stream_url": "https://radio.wavespb.com/live/db4d6ae2847afb5e/db4d6ae2847afb5e.m3u8",
+    "state": "MADHYA PRADESH",
+    "language": "Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/246",
+    "epg_id": "145",
+    "override": true
+  },
+  {
+    "name": "Akashvani Indore",
+    "stream_url": "https://radio.wavespb.com/live/da462cf24c40a65a/da462cf24c40a65a.m3u8",
+    "state": "MADHYA PRADESH",
+    "language": "Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/253",
+    "epg_id": "151",
+    "override": true
+  },
+  {
+    "name": "VBS Indore",
+    "stream_url": "https://radio.wavespb.com/live/69e63fd82c38e06a/69e63fd82c38e06a.m3u8",
+    "state": "MADHYA PRADESH",
+    "language": "Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/255",
+    "epg_id": "152",
+    "override": true
+  },
+  {
+    "name": "Akashvani Jabalpur",
+    "stream_url": "https://radio.wavespb.com/live/ccb18878a5e0399a/ccb18878a5e0399a.m3u8",
+    "state": "MADHYA PRADESH",
+    "language": "Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/306",
+    "epg_id": "153",
+    "override": true
+  },
+  {
+    "name": "Akashvani Kolhapur",
+    "stream_url": "https://radio.wavespb.com/live/7f050cef66718f7a/7f050cef66718f7a.m3u8",
+    "state": "MAHARASHTRA",
+    "language": "Marathi, Hindi, English",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/137",
+    "epg_id": "168",
+    "override": true
+  }
+]

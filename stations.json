@@ -297,7 +297,7 @@
   },
   {
     "name": "Akashvani Bhagalpur",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio292/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/a8c78a8fe3ebebb9/a8c78a8fe3ebebb9.m3u8",
     "state": "BIHAR",
     "language": "Maithili, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/223",
@@ -305,7 +305,7 @@
   },
   {
     "name": "Akashvani Darbhanga",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio160/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/8e074285599ed45d/8e074285599ed45d.m3u8",
     "state": "BIHAR",
     "language": "Maithili, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/333",
@@ -313,7 +313,7 @@
   },
   {
     "name": "Akashvani Patna",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio087/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/c398958b3874b441/c398958b3874b441.m3u8",
     "state": "BIHAR",
     "language": "Maithili, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/337",
@@ -321,7 +321,7 @@
   },
   {
     "name": "FM Rainbow Patna",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio252/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/cef8ad34fec1c9d9/cef8ad34fec1c9d9.m3u8",
     "state": "BIHAR",
     "language": "Maithili, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/338",
@@ -329,7 +329,7 @@
   },
   {
     "name": "VBS Patna",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio251/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8",
     "state": "BIHAR",
     "language": "Maithili, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/211",
@@ -337,7 +337,7 @@
   },
   {
     "name": "Akashvani Purnia Bihar",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio147/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/2d4feb204790b6e3/2d4feb204790b6e3.m3u8",
     "state": "BIHAR",
     "language": "Maithili, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/205",
@@ -361,7 +361,7 @@
   },
   {
     "name": "Akashvani Ambikapur",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio086/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/d212d057ad2d0fcb/d212d057ad2d0fcb.m3u8",
     "state": "CHHATISGARH",
     "language": "Chhattisgarhi, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/176",
@@ -377,7 +377,7 @@
   },
   {
     "name": "Akashvani Jagdalpur",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio201/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/aa855ed471f04f02/aa855ed471f04f02.m3u8",
     "state": "CHHATISGARH",
     "language": "Chhattisgarhi, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/313",
@@ -385,7 +385,7 @@
   },
   {
     "name": "Akashvani Raigarh",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio196/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/23671ec22696bc20/23671ec22696bc20.m3u8",
     "state": "CHHATISGARH",
     "language": "Chhattisgarhi, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/204",
@@ -401,7 +401,7 @@
   },
   {
     "name": "VBS Raipur",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio279/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/425403fbfe2280f4/425403fbfe2280f4.m3u8",
     "state": "CHHATISGARH",
     "language": "Chhattisgarhi, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/320",
@@ -425,19 +425,11 @@
   },
   {
     "name": "Akashvani Mhadei Panaji",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio049/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/029a89eb18474dbd/029a89eb18474dbd.m3u8",
     "state": "GOA",
     "language": "Konkani, Marathi, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/288",
     "epg_id": "84"
-  },
-  {
-    "name": "VBS Panaji",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio280/playlist.m3u8",
-    "state": "GOA",
-    "language": "Konkani, Marathi, Hindi",
-    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/334",
-    "epg_id": "85"
   },
   {
     "name": "VBS Panaji",
@@ -473,7 +465,7 @@
   },
   {
     "name": "Akashvani Bhuj",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio195/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/39f1810f00b8172a/39f1810f00b8172a.m3u8",
     "state": "GUJARAT",
     "language": "Gujarati, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/292",
@@ -497,7 +489,7 @@
   },
   {
     "name": "Akashvani Rajkot",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio155/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/a70ba921067c93ce/a70ba921067c93ce.m3u8",
     "state": "GUJARAT",
     "language": "Gujarati, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/153",
@@ -505,7 +497,7 @@
   },
   {
     "name": "VBS Rajkot",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio156/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/0387680fa6c6da33/0387680fa6c6da33.m3u8",
     "state": "GUJARAT",
     "language": "Gujarati, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/154",
@@ -937,7 +929,7 @@
   },
   {
     "name": "Akashvani Betul",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio108/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/4cfe5f1045c8a0d9/4cfe5f1045c8a0d9.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/324",
@@ -945,7 +937,7 @@
   },
   {
     "name": "Akashvani Bhopal",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio146/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/db4d6ae2847afb5e/db4d6ae2847afb5e.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/246",
@@ -961,7 +953,7 @@
   },
   {
     "name": "Akashvani Chhatarpur",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio104/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/f2085bd3baa1df6e/f2085bd3baa1df6e.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/274",
@@ -993,7 +985,7 @@
   },
   {
     "name": "Akashvani Indore",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio212/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/da462cf24c40a65a/da462cf24c40a65a.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/253",
@@ -1001,7 +993,7 @@
   },
   {
     "name": "VBS Indore",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio241/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/69e63fd82c38e06a/69e63fd82c38e06a.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/255",
@@ -1009,7 +1001,7 @@
   },
   {
     "name": "Akashvani Jabalpur",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio167/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/ccb18878a5e0399a/ccb18878a5e0399a.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/306",
@@ -1017,7 +1009,7 @@
   },
   {
     "name": "Akashvani Jabalpur FM",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio240/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/aacc7664f1a72d2b/aacc7664f1a72d2b.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/306",
@@ -1033,7 +1025,7 @@
   },
   {
     "name": "Akashvani Rewa",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio225/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/f1fadabe736fb80d/f1fadabe736fb80d.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/273",
@@ -1097,7 +1089,7 @@
   },
   {
     "name": "Akashvani Chhatrapati Sambhaji Nagar",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio065/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/0aa149c510dd74a3/0aa149c510dd74a3.m3u8",
     "state": "MAHARASHTRA",
     "language": "Marathi, Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/268",
@@ -1137,7 +1129,7 @@
   },
   {
     "name": "Akashvani Kolhapur",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/7f050cef66718f7a/7f050cef66718f7a.m3u8",
     "state": "MAHARASHTRA",
     "language": "Marathi, Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/137",
@@ -1217,7 +1209,7 @@
   },
   {
     "name": "Akashvani Dharashiv",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio132/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/9292ab34adae1d38/9292ab34adae1d38.m3u8",
     "state": "MAHARASHTRA",
     "language": "Marathi, Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/161",
@@ -1241,7 +1233,7 @@
   },
   {
     "name": "Akashvani Pune FM",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio013/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/7b3a089ab67dcf3c/7b3a089ab67dcf3c.m3u8",
     "state": "MAHARASHTRA",
     "language": "Marathi, Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/171",
@@ -1265,7 +1257,7 @@
   },
   {
     "name": "Akashvani Sangli",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio106/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/545fd5bb6cc5929b/545fd5bb6cc5929b.m3u8",
     "state": "MAHARASHTRA",
     "language": "Marathi, Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/279",
@@ -2185,7 +2177,7 @@
   },
   {
     "name": "Akashvani Murshidabad",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio169/playlist.m3u8",
+    "stream_url": "https://radio.wavespb.com/live/47a45f818dd9203b/47a45f818dd9203b.m3u8",
     "state": "WEST BENGAL",
     "language": "Bengali",
     "epg_url": "",
@@ -2214,125 +2206,5 @@
     "language": "Bengali",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/482",
     "epg_id": "293"
-  },
-  {
-    "name": "AIR Alwar",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio153/playlist.m3u8",
-    "state": "RĀJASTHĀN",
-    "language": "English,Hindi",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "Air FM Rainbow Bangalore",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/playlist.m3u8",
-    "state": "NATIONAL",
-    "language": "Kannada",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "AIR Jeypore",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio112/playlist.m3u8",
-    "state": "NATIONAL",
-    "language": "Hindi",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "Air Karaikal",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio050/playlist.m3u8",
-    "state": "TAMIL NĀDU",
-    "language": "Tamil",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "AIR KODAI FM",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8",
-    "state": "TAMIL NĀDU",
-    "language": "Tamil",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "AIR Madurai AM1269",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio127/chunklist.m3u8",
-    "state": "TAMIL NĀDU",
-    "language": "Hindi",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "AIR Madurai FM",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/chunklist.m3u8",
-    "state": "TAMIL NĀDU",
-    "language": "Tamil",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "AIR Malayalam",
-    "stream_url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8",
-    "state": "KERALA",
-    "language": "Malayalam",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "AIR Nagercoil",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8",
-    "state": "TAMIL NĀDU",
-    "language": "Tamil",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "AIR Puducherry 1215",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio097/chunklist.m3u8",
-    "state": "TAMIL NĀDU",
-    "language": "Hindi",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "AIR Tuticorin",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8",
-    "state": "NATIONAL",
-    "language": "Tamil",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "AIR Ujjain",
-    "stream_url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8",
-    "state": "MADHYA PRADESH",
-    "language": "Hindi",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "Air Vividh Bharti",
-    "stream_url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
-    "state": "NATIONAL",
-    "language": "Hindi",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "Vividh Bharati 102.8 FM in Hyderabad",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio034/playlist.m3u8",
-    "state": "NATIONAL",
-    "language": "Hindi",
-    "epg_url": "",
-    "epg_id": ""
-  },
-  {
-    "name": "Vividh Bharati Cuttack (VBS)",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
-    "state": "NATIONAL",
-    "language": "Hindi",
-    "epg_url": "",
-    "epg_id": ""
   }
 ]

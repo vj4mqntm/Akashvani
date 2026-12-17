@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""
-3-Layer Additive Merger for Akashvani stations.json (never drops live.php or extra_stations.json entries).
-Layer 1: Official akashvani.gov.in/radio/live.php output from scrape_radio.py (kept 100% intact).
-Layer 2: Curated extra_stations.json (static additions or verified wavespb.com upgrades, never auto-deleted).
-Layer 3: RadioBrowser API enrichment strictly whitelisted to official Prasar Bharati CDNs.
-"""
-
 import json
 import os
 import re
@@ -17,7 +10,6 @@ EXTRA_FILE = "extra_stations.json"
 ALLOWED_CDN_HOSTS = {
     "radio.wavespb.com",
     "d3r9rhourdc02u.cloudfront.net",
-    "air.pc.cdn.bitgravity.com",
 }
 RB_SERVERS = [
     "https://de1.api.radio-browser.info",
@@ -35,7 +27,7 @@ def norm_name(name: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", (name or "").lower())).strip()
 
 
-def is_official_pb_cdn(url: str) -> bool:
+def is_modern_pb_cdn(url: str) -> bool:
     try:
         p = urlparse(url)
         return p.scheme in ("http", "https") and (p.hostname or "").lower() in ALLOWED_CDN_HOSTS
@@ -44,7 +36,7 @@ def is_official_pb_cdn(url: str) -> bool:
 
 
 def fetch_radiobrowser_air() -> list:
-    headers = {"User-Agent": "WebRadioOS-AkashvaniMerger/1.0"}
+    headers = {"User-Agent": "WebRadioOS-AkashvaniMerger/2.0"}
     queries = [
         "/json/stations/search?countrycode=IN&name=akashvani&hidebroken=true&limit=500",
         "/json/stations/search?countrycode=IN&name=all%20india%20radio&hidebroken=true&limit=500",
@@ -68,7 +60,7 @@ def fetch_radiobrowser_air() -> list:
                         nm = (r.get("name") or "").strip()
                         if not u or not nm or u in seen_rb_urls:
                             continue
-                        if not is_official_pb_cdn(u):
+                        if not is_modern_pb_cdn(u):
                             continue
                         low_nm = nm.lower()
                         if not any(k in low_nm for k in AIR_KEYWORDS):
@@ -93,16 +85,25 @@ def main() -> None:
         raise SystemExit(f"{STATIONS_FILE} not found; run scrape_radio.py first.")
 
     with open(STATIONS_FILE, "r", encoding="utf-8") as f:
-        stations = json.load(f)
+        raw_stations = json.load(f)
 
-    if not isinstance(stations, list) or len(stations) < 50:
-        raise SystemExit(f"Invalid base station count ({len(stations)}); aborting merge.")
+    if not isinstance(raw_stations, list) or len(raw_stations) < 50:
+        raise SystemExit(f"Invalid base station count ({len(raw_stations)}); aborting merge.")
+
+    modern_names = {
+        norm_name(s.get("name", ""))
+        for s in raw_stations
+        if is_modern_pb_cdn(s.get("stream_url", ""))
+    }
+    stations = [
+        s for s in raw_stations
+        if not ("bitgravity.com" in (s.get("stream_url") or "").lower() and norm_name(s.get("name", "")) in modern_names)
+    ]
 
     base_count = len(stations)
     seen_urls = {norm_url(s.get("stream_url", "")) for s in stations if s.get("stream_url")}
     idx_by_name = {norm_name(s.get("name", "")): i for i, s in enumerate(stations)}
 
-    # Layer 2: Curated extra_stations.json (never auto-deleted)
     extra_added = 0
     extra_upgraded = 0
     if os.path.exists(EXTRA_FILE):
@@ -136,7 +137,6 @@ def main() -> None:
                 idx_by_name[nn] = len(stations) - 1
                 extra_added += 1
 
-    # Layer 3: Official Prasar Bharati CDN-whitelisted RadioBrowser enrichment (additive only)
     rb_added = 0
     try:
         rb_candidates = fetch_radiobrowser_air()
