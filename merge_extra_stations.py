@@ -3,6 +3,7 @@ import json
 import os
 import re
 import urllib.request
+from datetime import datetime, timezone
 from urllib.parse import urlparse
 
 STATIONS_FILE = "stations.json"
@@ -164,6 +165,9 @@ def main() -> None:
             rb_added += 1
     except Exception as exc:
         print(f"[WARN] RadioBrowser enrichment skipped: {exc}")
+
+    if stations:
+        stations[0]["last_checked_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 
     with open(STATIONS_FILE, "w", encoding="utf-8") as f:
         json.dump(stations, f, indent=2, ensure_ascii=False)
