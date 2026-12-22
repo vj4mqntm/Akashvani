@@ -126,9 +126,9 @@ def main() -> None:
                 if not nm or not u:
                     continue
                 nn = norm_name(nm)
-                if item.get("override") and nn in idx_by_name:
+                if (item.get("override") or item.get("force_override")) and nn in idx_by_name:
                     old_u = norm_url(stations[idx_by_name[nn]].get("stream_url", ""))
-                    if is_legacy_bitgravity(old_u):
+                    if item.get("force_override") or is_legacy_bitgravity(old_u):
                         if old_u != u:
                             stations[idx_by_name[nn]]["stream_url"] = u
                             seen_urls.add(u)
