@@ -2,7 +2,7 @@
 
 Automated daily mirror of All India Radio live stream URLs from [Akashvani](https://akashvani.gov.in/radio/live.php) for WebRadio OS.
 
-*Last updated: 2026-12-21 21:11:55 UTC*
+*Last updated: 2026-12-22 13:49:47 UTC*
 
 | Channel Name | Stream URL | State | Language | Programme Guide |
 | --- | --- | --- | --- | --- |

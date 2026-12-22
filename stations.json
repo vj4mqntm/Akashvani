@@ -6,7 +6,7 @@
     "language": "Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/128",
     "epg_id": "5",
-    "last_checked_utc": "2026-12-21 21:11:58 UTC"
+    "last_checked_utc": "2026-12-22 13:49:49 UTC"
   },
   {
     "name": "Vividh Bharati",
@@ -2154,7 +2154,7 @@
   },
   {
     "name": "FM Gold Kolkata",
-    "stream_url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol06/air070_Auto.m3u8",
+    "stream_url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio055/hlspbaudio05564kbps.m3u8",
     "state": "WEST BENGAL",
     "language": "Bengali, Hindi, English",
     "epg_url": "",
