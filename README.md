@@ -2,7 +2,7 @@
 
 Automated daily mirror of All India Radio live stream URLs from [Akashvani](https://akashvani.gov.in/radio/live.php) for WebRadio OS.
 
-*Last updated: 2026-12-29 18:31:52 UTC — 277 stations (`radio.wavespb.com`: 252, `d3r9rhourdc02u.cloudfront.net`: 23, `air.pc.cdn.bitgravity.com`: 2)*
+*Last updated: 2026-12-29 18:36:41 UTC — 277 stations (`radio.wavespb.com`: 252, `d3r9rhourdc02u.cloudfront.net`: 23, `airhlspush.pc.cdn.bitgravity.com`: 1, `air.pc.cdn.bitgravity.com`: 1)*
 
 | Channel Name | Stream URL | State | Language | Programme Guide |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ Automated daily mirror of All India Radio live stream URLs from [Akashvani](http
 | Akashvani Sagar | [Stream](https://radio.wavespb.com/live/b60eae3df5a29197/b60eae3df5a29197.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/305) |
 | Akashvani Shahdol | [Stream](https://radio.wavespb.com/live/0f046e291da2017b/0f046e291da2017b.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/317) |
 | Akashvani Shivpuri | [Stream](https://radio.wavespb.com/live/db8c03f2dcb2e896/db8c03f2dcb2e896.m3u8) | MADHYA PRADESH | Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/250) |
-| Akashvani Ujjain | [Stream](https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8) | MADHYA PRADESH | Hindi |  |
+| Akashvani Ujjain | [Stream](https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio233/hlspbaudio23364kbps.m3u8) | MADHYA PRADESH | Hindi |  |
 | Akashvani Ahilyanagar (Ahmednagar) | [Stream](https://radio.wavespb.com/live/e52945b98fa63678/e52945b98fa63678.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/182) |
 | Akashvani Akola | [Stream](https://radio.wavespb.com/live/5dd27f81c839f0f5/5dd27f81c839f0f5.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/262) |
 | Akashvani Amravati | [Stream](https://radio.wavespb.com/live/662185c15bea296f/662185c15bea296f.m3u8) | MAHARASHTRA | Marathi, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/173) |

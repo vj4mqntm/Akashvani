@@ -6,7 +6,7 @@
     "language": "Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/128",
     "epg_id": "5",
-    "last_checked_utc": "2026-12-29 18:31:52 UTC"
+    "last_checked_utc": "2026-12-29 18:36:41 UTC"
   },
   {
     "name": "Vividh Bharati",
@@ -1066,7 +1066,7 @@
   },
   {
     "name": "Akashvani Ujjain",
-    "stream_url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8",
+    "stream_url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio233/hlspbaudio23364kbps.m3u8",
     "state": "MADHYA PRADESH",
     "language": "Hindi",
     "epg_url": "",
