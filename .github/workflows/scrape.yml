@@ -51,6 +51,9 @@ jobs:
         run: |
           python -c "import json, os; sz=os.path.getsize('stations.json'); d=json.load(open('stations.json', encoding='utf-8')); assert len(d) >= 200, f'Too few stations: {len(d)}'; assert sz < 480000, f'stations.json too large for ESP32 buffer: {sz}'; assert all(s.get('name') and str(s.get('stream_url','')).startswith(('http://','https://')) for s in d), 'Invalid entry found'; print(f'Validated {len(d)} stations ({sz} bytes)')"
 
+      - name: Run non-destructive HLS health check
+        run: python check_hls_health.py --workers 12 --timeout 8
+
       - name: Commit and push updated list
         run: |
           git config user.name "github-actions[bot]"
