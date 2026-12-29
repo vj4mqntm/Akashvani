@@ -2,7 +2,7 @@
 
 Automated daily mirror of All India Radio live stream URLs from [Akashvani](https://akashvani.gov.in/radio/live.php) for WebRadio OS.
 
-*Last updated: 2026-12-28 22:49:08 UTC*
+*Last updated: 2026-12-29 18:19:03 UTC — 275 stations (`radio.wavespb.com`: 250, `d3r9rhourdc02u.cloudfront.net`: 22, `air.pc.cdn.bitgravity.com`: 2, `airhlspush.pc.cdn.bitgravity.com`: 1)*
 
 | Channel Name | Stream URL | State | Language | Programme Guide |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,6 @@ Automated daily mirror of All India Radio live stream URLs from [Akashvani](http
 | Akashvani Raigarh | [Stream](https://radio.wavespb.com/live/23671ec22696bc20/23671ec22696bc20.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/204) |
 | Akashvani Chhattisgarh | [Stream](https://radio.wavespb.com/live/5ed52a2deec8534e/5ed52a2deec8534e.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/319) |
 | VBS Raipur | [Stream](https://radio.wavespb.com/live/425403fbfe2280f4/425403fbfe2280f4.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/320) |
-| Akashvani Saraipali | [Stream](https://radio.wavespb.com/live/5ed52a2deec8534e/5ed52a2deec8534e.m3u8) | CHHATISGARH | Chhattisgarhi, Hindi |  |
 | Akashvani Daman | [Stream](https://radio.wavespb.com/live/c124a58382e75a46/c124a58382e75a46.m3u8) | DAMAN AND DIU | Gujarati, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/260) |
 | Akashvani Mhadei Panaji | [Stream](https://radio.wavespb.com/live/029a89eb18474dbd/029a89eb18474dbd.m3u8) | GOA | Konkani, Marathi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/288) |
 | VBS Panaji | [Stream](https://radio.wavespb.com/live/b81bbbde96b8e2b9/b81bbbde96b8e2b9.m3u8) | GOA | Konkani, Marathi, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/334) |
@@ -195,7 +194,6 @@ Automated daily mirror of All India Radio live stream URLs from [Akashvani](http
 | Akashvani Puri FM | [Stream](https://radio.wavespb.com/live/82893b35c7d1fa49/82893b35c7d1fa49.m3u8) | ODISHA | Odia, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/218) |
 | Akashvani Rourkela | [Stream](https://radio.wavespb.com/live/6f4b24b6ac501e88/6f4b24b6ac501e88.m3u8) | ODISHA | Odia, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/221) |
 | Akashvani Mahanadi Sambalpur | [Stream](https://radio.wavespb.com/live/a6aee9a607d6b17a/a6aee9a607d6b17a.m3u8) | ODISHA | Odia, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/390) |
-| Akashvani Sambalpur | [Stream](https://radio.wavespb.com/live/a6aee9a607d6b17a/a6aee9a607d6b17a.m3u8) | ODISHA | Odia, Hindi | [EPG](https://cuesheets.prasarbharati.org/viewsheet/390) |
 | Akashvani Karaikal | [Stream](https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8) | PUDUCHERRY | Tamil, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/407) |
 | Akashvani Puducherry | [Stream](https://radio.wavespb.com/live/6b93ba50696fddcd/6b93ba50696fddcd.m3u8) | PUDUCHERRY | Tamil, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/373) |
 | FM Rainbow Puducherry | [Stream](https://radio.wavespb.com/live/0e2a3509c6d25e11/0e2a3509c6d25e11.m3u8) | PUDUCHERRY | Tamil, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/373) |
@@ -275,7 +273,7 @@ Automated daily mirror of All India Radio live stream URLs from [Akashvani](http
 | Akashvani Bangla | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol07/air071_Auto.m3u8) | WEST BENGAL | Bengali |  |
 | Akashvani Kolkata Geetanjali | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol01/air065_Auto.m3u8) | WEST BENGAL | Bengali |  |
 | Akashvani Kolkata Sanchayita | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol02/air066_Auto.m3u8) | WEST BENGAL | Bengali |  |
-| FM Gold Kolkata | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol06/air070_Auto.m3u8) | WEST BENGAL | Bengali, Hindi, English |  |
+| FM Gold Kolkata | [Stream](https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio055/hlspbaudio05564kbps.m3u8) | WEST BENGAL | Bengali, Hindi, English |  |
 | FM Rainbow Kolkata | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol05/air069_Auto.m3u8) | WEST BENGAL | Bengali, Hindi, English |  |
 | VBS Kolkata | [Stream](https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol04/air068_Auto.m3u8) | WEST BENGAL | Bengali, Hindi, English | [EPG](https://cuesheets.prasarbharati.org/viewsheet/413) |
 | Akashvani Kurseong | [Stream](https://radio.wavespb.com/live/1f781b48497e67d3/1f781b48497e67d3.m3u8) | WEST BENGAL | Bengali | [EPG](https://cuesheets.prasarbharati.org/viewsheet/287) |

@@ -31,20 +31,25 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Scrape Akashvani live streams (with retry)
+      - name: Scrape Akashvani live streams (with fail-safe retry)
         run: |
+          ok=0
           for i in 1 2 3; do
-            python scrape_radio.py && break
+            if python scrape_radio.py; then
+              ok=1
+              break
+            fi
             echo "Attempt $i failed, retrying in 10s..."
             sleep 10
           done
+          [ "$ok" -eq 1 ] || exit 1
 
-      - name: Merge curated extras & PB-CDN RadioBrowser stations (additive)
+      - name: Merge curated extras & PB-CDN RadioBrowser stations
         run: python merge_extra_stations.py
 
-      - name: Validate stations.json (zero-loss guard)
+      - name: Validate stations.json (zero-loss & ESP32 size guard)
         run: |
-          python -c "import json; d=json.load(open('stations.json', encoding='utf-8')); assert len(d) >= 50, f'Too few stations: {len(d)}'; print(f'Validated {len(d)} total stations')"
+          python -c "import json, os; sz=os.path.getsize('stations.json'); d=json.load(open('stations.json', encoding='utf-8')); assert len(d) >= 200, f'Too few stations: {len(d)}'; assert sz < 480000, f'stations.json too large for ESP32 buffer: {sz}'; assert all(s.get('name') and str(s.get('stream_url','')).startswith(('http://','https://')) for s in d), 'Invalid entry found'; print(f'Validated {len(d)} stations ({sz} bytes)')"
 
       - name: Commit and push updated list
         run: |
