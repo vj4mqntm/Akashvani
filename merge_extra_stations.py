@@ -78,7 +78,7 @@ def strip_meta(stations: list) -> list:
 
 
 def fetch_radiobrowser_air() -> list:
-    headers = {"User-Agent": "WebRadioOS-AkashvaniMerger/2.2"}
+    headers = {"User-Agent": "WebRadioOS-AkashvaniMerger/2.3"}
     queries = [
         "/json/stations/search?countrycode=IN&name=akashvani&hidebroken=true&limit=500",
         "/json/stations/search?countrycode=IN&name=all%20india%20radio&hidebroken=true&limit=500",
@@ -171,7 +171,8 @@ def write_step_summary(stations: list, prev_stations: list, stats: dict, changed
         "",
         f"- **Status:** {'Updated' if changed else 'No changes detected'}",
         f"- **Total stations:** {len(stations)} (base={stats['base']}, extra_added={stats['extra_added']}, "
-        f"extra_upgraded={stats['extra_upgraded']}, rb_added={stats['rb_added']}, rb_upgraded={stats['rb_upgraded']})",
+        f"extra_upgraded={stats['extra_upgraded']}, rb_added={stats['rb_added']}, "
+        f"rb_upgraded={stats['rb_upgraded']}, retained_prev={stats['retained_prev']})",
         "- **CDN hosts:** " + ", ".join(f"`{h}` ({c})" for h, c in hosts.most_common()),
         f"- **Remaining bitgravity ({len(bg_list)}):** {', '.join(bg_list) if bg_list else 'None'}",
         f"- **Diff vs previous:** +{len(added)} added, -{len(removed)} removed, ~{len(url_changed)} URLs changed",
@@ -219,9 +220,12 @@ def main() -> None:
         if is_modern_pb_cdn(s.get("stream_url", ""))
     }
     stations = []
+    seen_name_url = set()
     seen_urls = set()
     idx_by_canon = {}
 
+    # Keep all distinct live.php channels (even if two named channels share a relay URL);
+    # only skip exact (name, url) duplicates or legacy bitgravity copies of an already-modern name.
     for s in raw_stations:
         u = norm_url(s.get("stream_url", ""))
         nm = (s.get("name") or "").strip()
@@ -230,7 +234,7 @@ def main() -> None:
         cn = canon_air_name(nm)
         if is_legacy_bitgravity(u) and cn in modern_names:
             continue
-        if u in seen_urls:
+        if (cn, u) in seen_name_url:
             continue
         stations.append({
             "name": nm,
@@ -240,6 +244,7 @@ def main() -> None:
             "epg_url": (s.get("epg_url") or "").strip(),
             "epg_id": str(s.get("epg_id") or ""),
         })
+        seen_name_url.add((cn, u))
         seen_urls.add(u)
         idx_by_canon.setdefault(cn, len(stations) - 1)
 
@@ -269,7 +274,7 @@ def main() -> None:
                         extra_yielded += 1
                         print(f"[YIELD] {nm}: live.php already upgraded to {old_u}")
                     continue
-                if u in seen_urls or cn in idx_by_canon:
+                if cn in idx_by_canon or u in seen_urls:
                     continue
                 stations.append({
                     "name": nm,
@@ -279,6 +284,7 @@ def main() -> None:
                     "epg_url": (item.get("epg_url") or "").strip(),
                     "epg_id": str(item.get("epg_id") or ""),
                 })
+                seen_name_url.add((cn, u))
                 seen_urls.add(u)
                 idx_by_canon[cn] = len(stations) - 1
                 extra_added += 1
@@ -301,11 +307,41 @@ def main() -> None:
             if u in seen_urls:
                 continue
             stations.append(item)
+            seen_name_url.add((cn, u))
             seen_urls.add(u)
             idx_by_canon[cn] = len(stations) - 1
             rb_added += 1
     except Exception as exc:
         print(f"[WARN] RadioBrowser enrichment skipped: {exc}")
+
+    # Zero-deletion retention: never drop a previously known station just because
+    # it is temporarily off-air or unlisted during a time-based broadcast window.
+    retained_prev = 0
+    for prev in prev_stations:
+        if not isinstance(prev, dict):
+            continue
+        nm = (prev.get("name") or "").strip()
+        u = norm_url(prev.get("stream_url") or "")
+        if not nm or not u:
+            continue
+        cn = canon_air_name(nm)
+        if cn in idx_by_canon:
+            continue
+        if is_legacy_bitgravity(u) and cn in modern_names:
+            continue
+        stations.append({
+            "name": nm,
+            "stream_url": u,
+            "state": (prev.get("state") or "NATIONAL").strip(),
+            "language": (prev.get("language") or "Hindi").strip(),
+            "epg_url": (prev.get("epg_url") or "").strip(),
+            "epg_id": str(prev.get("epg_id") or ""),
+        })
+        seen_name_url.add((cn, u))
+        seen_urls.add(u)
+        idx_by_canon[cn] = len(stations) - 1
+        retained_prev += 1
+        print(f"[RETAIN] Preserved temporarily unlisted/off-air station: {nm}")
 
     if len(stations) < MIN_TOTAL_STATIONS:
         raise SystemExit(f"Merged count {len(stations)} < {MIN_TOTAL_STATIONS}; aborting write.")
@@ -332,6 +368,7 @@ def main() -> None:
         "extra_yielded": extra_yielded,
         "rb_added": rb_added,
         "rb_upgraded": rb_upgraded,
+        "retained_prev": retained_prev,
         "unknown_hosts": unknown_hosts,
     }
 
@@ -346,7 +383,7 @@ def main() -> None:
         print(
             f"[OK] Updated stations.json & README.md: base={base_count}, extra_added={extra_added}, "
             f"extra_upgraded={extra_upgraded}, extra_yielded={extra_yielded}, "
-            f"rb_added={rb_added}, rb_upgraded={rb_upgraded}, total={len(stations)}"
+            f"rb_added={rb_added}, rb_upgraded={rb_upgraded}, retained_prev={retained_prev}, total={len(stations)}"
         )
     else:
         print(

@@ -6,7 +6,7 @@
     "language": "Hindi, English",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/128",
     "epg_id": "5",
-    "last_checked_utc": "2026-12-29 18:27:40 UTC"
+    "last_checked_utc": "2026-12-29 18:31:52 UTC"
   },
   {
     "name": "Vividh Bharati",
@@ -407,6 +407,14 @@
     "language": "Chhattisgarhi, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/320",
     "epg_id": "81"
+  },
+  {
+    "name": "Akashvani Saraipali",
+    "stream_url": "https://radio.wavespb.com/live/5ed52a2deec8534e/5ed52a2deec8534e.m3u8",
+    "state": "CHHATISGARH",
+    "language": "Chhattisgarhi, Hindi",
+    "epg_url": "",
+    "epg_id": "82"
   },
   {
     "name": "Akashvani Daman",
@@ -1503,6 +1511,14 @@
     "language": "Odia, Hindi",
     "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/390",
     "epg_id": "213"
+  },
+  {
+    "name": "Akashvani Sambalpur",
+    "stream_url": "https://radio.wavespb.com/live/a6aee9a607d6b17a/a6aee9a607d6b17a.m3u8",
+    "state": "ODISHA",
+    "language": "Odia, Hindi",
+    "epg_url": "https://cuesheets.prasarbharati.org/viewsheet/390",
+    "epg_id": "214"
   },
   {
     "name": "Akashvani Karaikal",
